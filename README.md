@@ -20,7 +20,7 @@ A parcel or billing email can ask you to pay a fee or open a link, and a fake DH
 | What | Time and what it needs |
 | --- | --- |
 | [Try the sample inbox](#try-it-5-steps-no-setup) on the live site | 5 steps, no setup, no account |
-| Watch the film: `TBD-post-build: film URL (YouTube, under 2:30, not filmed yet)` | Under 2:30 (the event allows 3 minutes) |
+| [Watch the film](https://youtu.be/0MWIvMXCMyQ) | 2:15.8, YouTube, currently unlisted (the event allows 3 minutes) |
 | [Judge extension zip](https://did-i-order-this.vercel.app/downloads/did-i-order-this-extension-0.1.0.zip) and its [test page](https://did-i-order-this.vercel.app/extension-demo/) | 4 steps, desktop Chrome 138 or later ([how](docs/TESTING.md#5-chrome-extension-desktop-chrome-138-or-later)) |
 | [One-command check](#more-ways-to-test): `npm ci` then `npm run verify` | About 30 to 40 seconds on the build machine, Node 22.22 or later |
 | [How It Compares](#how-it-compares), [Tracks](#tracks), [how it was built](#built-during-buildhybridai-2026), [testing guide](docs/TESTING.md) | Reference |
@@ -233,7 +233,7 @@ There is no product server to run. Orders stay on the device. The site is hosted
 | New project | All commits are inside the submission period. Earlier work reused is disclosed below: the on-device warm-up approach, supplied media, and parts of a CSS checklist |
 | Value proposition, features, and instructions | The tagline and [What's New Here](#whats-new-here) (value), [What Works Today](#what-works-today) (features), [Try It](#try-it-5-steps-no-setup) and [More Ways to Test](#more-ways-to-test) (instructions), plus a hosted project URL (encouraged by the rules) |
 | Open source license | Apache-2.0, the rules' preferred license, in the `LICENSE` file and shown in the GitHub About box |
-| Demonstration video | Required on the Devpost form, public on YouTube, in English, under 2:30 (the event allows 3 minutes). Its link goes in the film line under [Quick Links](#quick-links) |
+| Demonstration video | [https://youtu.be/0MWIvMXCMyQ](https://youtu.be/0MWIvMXCMyQ), 2:15.8, English, currently unlisted on YouTube (the event allows 3 minutes). See [Quick Links](#quick-links) |
 | No production secrets in the repo, form, or testing instructions | `.env.example` uses placeholders only; `npm run verify` scans for secrets |
 
 **AI code:** Grok Bot wrote the product code, the tests, the docs, and the verify pipeline, and built the earlier site and v6 UI, directed by Oh-Jay. Claude helped plan the idea on 11 and 12 Nov 2026 (no code before the first commit). Claude Opus 5.5 did the v7 and UI-NEXT passes from 15 to 17 Nov 2026 (13 commits reachable from `main`, each with a Co-Authored-By line; three earlier v7 commits were squashed into the 16 Nov import); see the build log fold. Oh-Jay chose the idea, wrote the product and design briefs, made the product decisions, and reviewed the builds on his phone.

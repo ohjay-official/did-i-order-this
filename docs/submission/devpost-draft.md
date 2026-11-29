@@ -1,12 +1,12 @@
 # Devpost draft: Did I Order This? (DRAFT, not submitted)
 
-Refreshed 27 Nov 2026 against the README on `main` at `5985f4d` (production at the start of this refresh; the last code change is `e528bd3` round 7 security fixes). Nothing here has been pasted into Devpost. The only placeholder is the film URL, marked `FILM_URL`.
+Refreshed 29 Nov 2026 against the README on `main` at `f819f8f` (production at the start of this refresh; the last code change is `e528bd3` round 7 security fixes). Nothing here has been pasted into Devpost. The film URL is filled in below.
 
 Deadline: Mon 30 Nov 2026, 2:00 PM PT = **23:00 Africa/Lagos**. Target: submit by **20:00 Africa/Lagos**. After the deadline the entry locks and later commits are not evaluated.
 
 ## Fields only Oh-Jay can fill or confirm on the form
 
-1. **Video demo link:** `FILM_URL` (public YouTube, under 2:30, English or English subtitles; the event allows 3:00).
+1. **Video demo link:** https://youtu.be/0MWIvMXCMyQ (YouTube, 2:15.8, English; the event allows 3:00). Currently unlisted; set it to public if the form requires a public video.
 2. **Submitter details:** individual entrant, your country of residence, and the eligibility tick boxes (age of majority, not in an excluded country, not a Google or Devpost employee or family member).
 3. **Team members:** only you, unless you add someone.
 4. **Image gallery and thumbnail:** upload from the repo's `docs/images/` (all are real captures of the live site with sample data; none show your phone). Suggested thumbnail: `docs/images/sample-verdict-prepared.png`.
@@ -42,7 +42,9 @@ No. This is a new project. The first commit reachable from `main` is `72f7212`, 
 
 ## Video demo link
 
-FILM_URL
+https://youtu.be/0MWIvMXCMyQ
+
+The film is 2 minutes 15.8 seconds (YouTube reports 135.799 seconds). Narration is an AI voice (ElevenLabs stock voice), not Oh-Jay's own voice. Music is from Mixkit. The film is currently unlisted.
 
 ## About the project
 
@@ -123,7 +125,7 @@ Full steps with every on-screen string: `docs/TESTING.md` in the repo. One-comma
 
 ## Before you press Submit
 
-1. `FILM_URL` replaced here and in the README (Grok does the README); the video is public, under 2:30, captions on.
+1. Film link is https://youtu.be/0MWIvMXCMyQ (2:15.8). The film is currently unlisted; make it public if Devpost requires a public video. Check that captions are on.
 2. Grok's final pre-submit check has passed (live site, zip, numbers here match the README).
 
 (Repo is public, checked 23 Nov.)
